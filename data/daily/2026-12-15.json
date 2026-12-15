@@ -1,0 +1,242 @@
+[
+  {
+    "date": "2026-12-15",
+    "currency": "AED",
+    "rate": 128.08
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "AMD",
+    "rate": 13.18
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "AUD",
+    "rate": 305.67
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "AZN",
+    "rate": 277.53
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "BRL",
+    "rate": 81.84
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "BYN",
+    "rate": 155.35
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "CAD",
+    "rate": 326.92
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "CHF",
+    "rate": 544.2
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "CNY",
+    "rate": 70.29
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "CZK",
+    "rate": 20.67
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "DKK",
+    "rate": 67.72
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "EGP",
+    "rate": 8.68
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "EUR",
+    "rate": 506.16
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "GBP",
+    "rate": 606.22
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "GEL",
+    "rate": 184.04
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "HKD",
+    "rate": 60.06
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "HUF",
+    "rate": 13.76
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "IDR",
+    "rate": 25.56
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "ILS",
+    "rate": 142.09
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "INR",
+    "rate": 5.1
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "IRR",
+    "rate": 2.34
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "JPY",
+    "rate": 2.9
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "KGS",
+    "rate": 5.38
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "KRW",
+    "rate": 35.45
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "KWD",
+    "rate": 1518.92
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "MDL",
+    "rate": 25.4
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "MNT",
+    "rate": 13.04
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "MXN",
+    "rate": 23.6
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "MYR",
+    "rate": 112.78
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "NOK",
+    "rate": 47.12
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "OMR",
+    "rate": 1221.88
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "PKR",
+    "rate": 1.7
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "PLN",
+    "rate": 113.45
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "QAR",
+    "rate": 129.34
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "RON",
+    "rate": 94.67
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "RUB",
+    "rate": 5.66
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "SAR",
+    "rate": 125.3
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "SEK",
+    "rate": 44.9
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "SGD",
+    "rate": 362.3
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "THB",
+    "rate": 13.81
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "TJS",
+    "rate": 51.19
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "TRY",
+    "rate": 9.18
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "UAH",
+    "rate": 10.37
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "USD",
+    "rate": 470.41
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "UZS",
+    "rate": 3.87
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "VND",
+    "rate": 18.06
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "XDR",
+    "rate": 628.21
+  },
+  {
+    "date": "2026-12-15",
+    "currency": "ZAR",
+    "rate": 26.82
+  }
+]
